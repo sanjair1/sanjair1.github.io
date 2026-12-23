@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sanjai R — Software Engineer Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Sanjai R — Computer Science and Engineering graduate (B.Tech 2026) skilled in Python, JavaScript, React, Flask, SQL, Google Gemini AI, and computer vision."
+  />
+  <meta name="author" content="Sanjai R" />
+  <meta name="theme-color" content="#2563eb" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="Sanjai R — Software Engineer Portfolio" />
+  <meta
+    property="og:description"
+    content="CSE graduate with three internships in web development and data analytics. Building reliable, user-focused applications with Python, React, Flask, SQL, and AI."
+  />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sanjai R — Software Engineer Portfolio" />
+  <meta
+    name="twitter:description"
+    content="Portfolio showcasing full-stack web apps, Google Gemini AI projects, computer vision systems, and data analytics experience."
+  />
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Google Fonts with graceful system fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Prevent theme flash on reload -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("sr-theme");
+        if (saved === "dark" || saved === "light") {
+          document.documentElement.setAttribute("data-theme", saved);
+        } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Sanjai R Home">
+        <span class="brand-mark" aria-hidden="true">SR</span>
+        <span class="brand-text">Sanjai R</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#credentials">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Toggle dark mode"
+          title="Toggle color theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Let's Talk</a>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <svg class="menu-open-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+          <svg class="menu-close-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#credentials">Education &amp; Certs</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Entry-Level Software Engineer Roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="text-gradient">Sanjai R</span>.<br />
+            Building reliable web &amp; AI software.
+          </h1>
+
+          <p class="hero-lead">
+            Computer Science and Engineering graduate based in Trichy, Tamil Nadu, with three internships across web development and data analytics. Focused on clean code, responsive interfaces, and practical AI &amp; computer vision applications.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              View Projects
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            <!-- Optional: place your PDF resume inside this folder as resume.pdf and uncomment below -->
+            <!-- <a href="resume.pdf" download class="btn btn-ghost">Download Resume</a> -->
+          </div>
+
+          <div class="hero-links" aria-label="Social and contact links">
+            <a href="https://github.com/sanjair1" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/-sanjai-r" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+
+            <button type="button" class="social-pill copy-email-btn" data-email="sanjair285@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-10 6L2 7"></path>
+              </svg>
+              <span>sanjair285@gmail.com</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Hero Right Card: Crisp Developer Snapshot -->
+        <aside class="hero-card reveal" aria-label="Developer profile snapshot">
+          <div class="code-card">
+            <div class="code-card-header">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="code-filename">sanjai_profile.json</span>
+              <span class="code-badge">B.Tech CSE</span>
+            </div>
+            <pre class="code-body" aria-label="Profile JSON summary"><code><span class="tok-brace">{</span>
+  <span class="tok-key">"name"</span>: <span class="tok-str">"Sanjai R"</span>,
+  <span class="tok-key">"location"</span>: <span class="tok-str">"Trichy, Tamil Nadu"</span>,
+  <span class="tok-key">"education"</span>: <span class="tok-str">"B.Tech CSE (2022–2026)"</span>,
+  <span class="tok-key">"cgpa"</span>: <span class="tok-num">7.3</span>,
+  <span class="tok-key">"core_stack"</span>: [
+    <span class="tok-str">"Python"</span>, <span class="tok-str">"JavaScript"</span>, <span class="tok-str">"React"</span>,
+    <span class="tok-str">"Flask"</span>, <span class="tok-str">"MySQL"</span>
+  ],
+  <span class="tok-key">"focus"</span>: [
+    <span class="tok-str">"Full-Stack Web Dev"</span>,
+    <span class="tok-str">"Google Gemini AI"</span>,
+    <span class="tok-str">"Computer Vision"</span>
+  ],
+  <span class="tok-key">"open_to_work"</span>: <span class="tok-bool">true</span>
+<span class="tok-brace">}</span></code></pre>
+          </div>
+
+          <div class="hero-stats" aria-label="Profile highlights">
+            <div class="stat-item">
+              <span class="stat-value">3</span>
+              <span class="stat-label">Internships</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">3</span>
+              <span class="stat-label">Featured Projects</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">6</span>
+              <span class="stat-label">Certifications</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">7.3</span>
+              <span class="stat-label">B.Tech CGPA</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">01 / About</span>
+          <h2 class="section-title">Engineering practical, user-focused software</h2>
+          <p class="section-desc">
+            Computer Science and Engineering graduate with hands-on experience delivering responsive web interfaces, Python/Flask backends, and data-driven reporting workflows.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>Full-Stack Web Development</h3>
+            <p>
+              Designing responsive React and HTML5/CSS3 interfaces backed by Flask APIs and relational MySQL schemas, with clean navigation and cross-browser polish.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a4 4 0 0 0-4 4v2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-2V6a4 4 0 0 0-4-4z"></path>
+                <circle cx="9" cy="14" r="1"></circle>
+                <circle cx="15" cy="14" r="1"></circle>
+              </svg>
+            </div>
+            <h3>AI &amp; Computer Vision</h3>
+            <p>
+              Integrating Google Gemini AI for personalized web experiences and building real-time OpenCV &amp; NumPy systems tuned for precision and responsiveness.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="20" x2="18" y2="10"></line>
+                <line x1="12" y1="20" x2="12" y2="4"></line>
+                <line x1="6" y1="20" x2="6" y2="14"></line>
+              </svg>
+            </div>
+            <h3>Data Analytics &amp; Automation</h3>
+            <p>
+              Cleaning and transforming raw datasets with Python, Pandas, NumPy, Excel, and Power BI into clear visual summaries and automated reporting workflows.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">02 / Experience</span>
+          <h2 class="section-title">Internship Experience</h2>
+          <p class="section-desc">
+            Three industry internships across web development, data analytics, and front-end engineering.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <span class="company-badge">OASIS INFOBYTE</span>
+                  <h3 class="timeline-role">Web Development Intern</h3>
+                </div>
+                <span class="year-pill">2025</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Engineered and deployed responsive web interfaces with HTML5, CSS3, and JavaScript.</li>
+                <li>Connected front-end components to back-end logic, strengthening navigation and page responsiveness.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Responsive UI</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <span class="company-badge">INTERNPE</span>
+                  <h3 class="timeline-role">Data Analytics Intern</h3>
+                </div>
+                <span class="year-pill">2025</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Transformed raw datasets into clear trends by cleaning and analyzing them with Python, NumPy, and Excel.</li>
+                <li>Automated recurring spreadsheet workflows and created visual summaries that supported data-driven reporting.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="tag">Python</span>
+                <span class="tag">NumPy</span>
+                <span class="tag">Microsoft Excel</span>
+                <span class="tag">Data Visualization</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-head">
+                <div>
+                  <span class="company-badge">INTERNPE</span>
+                  <h3 class="timeline-role">Front-End Development Intern</h3>
+                </div>
+                <span class="year-pill">2024</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Crafted interactive layouts and reusable components optimized for mobile and cross-browser use.</li>
+                <li>Resolved layout bugs collaboratively through Git and GitHub, delivering assigned tasks on schedule.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">Git</span>
+                <span class="tag">GitHub</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div class="section-header">
+            <span class="section-index">03 / Projects</span>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-desc">
+              Selected software projects spanning generative AI, real-time computer vision, and full-stack web engineering.
+            </p>
+          </div>
+
+          <div class="filter-group" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI &amp; CV</button>
+            <button type="button" class="filter-btn" data-filter="fullstack" role="tab" aria-selected="false">Full-Stack</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Personal Tourist Assistant -->
+          <article class="project-card reveal" data-category="ai fullstack" data-project-id="tourist-assistant">
+            <div class="project-visual visual-tourist" aria-hidden="true">
+              <svg viewBox="0 0 400 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="tg1" x1="0" y1="0" x2="400" y2="210" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#1d4ed8" stop-opacity="0.14"/>
+                    <stop offset="1" stop-color="#0ea5e9" stop-opacity="0.06"/>
+                  </linearGradient>
+                </defs>
+                <rect width="400" height="210" fill="url(#tg1)"/>
+                <!-- Subtle grid -->
+                <g stroke="currentColor" stroke-opacity="0.08" stroke-width="1">
+                  <line x1="0" y1="42" x2="400" y2="42"/>
+                  <line x1="0" y1="84" x2="400" y2="84"/>
+                  <line x1="0" y1="126" x2="400" y2="126"/>
+                  <line x1="0" y1="168" x2="400" y2="168"/>
+                  <line x1="80" y1="0" x2="80" y2="210"/>
+                  <line x1="160" y1="0" x2="160" y2="210"/>
+                  <line x1="240" y1="0" x2="240" y2="210"/>
+                  <line x1="320" y1="0" x2="320" y2="210"/>
+                </g>
+                <!-- Travel route path -->
+                <path d="M58 148 C118 76, 174 166, 232 94 S320 62, 346 82" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="6 6" stroke-linecap="round"/>
+                <!-- Route nodes -->
+                <circle cx="58" cy="148" r="7" fill="#2563eb"/>
+                <circle cx="58" cy="148" r="14" stroke="#2563eb" stroke-opacity="0.3" stroke-width="1.5"/>
+                <circle cx="154" cy="126" r="5" fill="#0ea5e9"/>
+                <circle cx="232" cy="94" r="6" fill="#2563eb"/>
+                <!-- Destination pin -->
+                <circle cx="346" cy="82" r="16" fill="#2563eb" fill-opacity="0.14"/>
+                <circle cx="346" cy="82" r="7" fill="#2563eb"/>
+                <!-- Gemini sparkle -->
+                <path d="M306 34 C306 44, 308 46, 318 46 C308 46, 306 48, 306 58 C306 48, 304 46, 294 46 C304 46, 306 44, 306 34Z" fill="#2563eb" fill-opacity="0.85"/>
+                <!-- Floating expense mini-card -->
+                <rect x="28" y="28" width="128" height="58" rx="10" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+                <rect x="42" y="42" width="54" height="6" rx="3" fill="var(--accent)" fill-opacity="0.7"/>
+                <rect x="42" y="55" width="96" height="5" rx="2.5" fill="var(--text-muted)" fill-opacity="0.28"/>
+                <rect x="42" y="67" width="68" height="5" rx="2.5" fill="var(--text-muted)" fill-opacity="0.18"/>
+                <!-- Bottom chart bars -->
+                <rect x="256" y="136" width="114" height="48" rx="10" fill="var(--surface)" stroke="var(--border)" stroke-width="1"/>
+                <rect x="274" y="160" width="10" height="14" rx="2" fill="#93c5fd"/>
+                <rect x="292" y="150" width="10" height="24" rx="2" fill="#60a5fa"/>
+                <rect x="310" y="155" width="10" height="19" rx="2" fill="#3b82f6"/>
+                <rect x="328" y="145" width="10" height="29" rx="2" fill="#2563eb"/>
+                <rect x="346" y="152" width="10" height="22" rx="2" fill="#1d4ed8"/>
+              </svg>
+              <span class="project-category-badge">AI Web App</span>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Personal Tourist Assistant</h3>
+              <p class="project-summary">
+                Google Gemini AI-powered travel web app that generates personalized itineraries, tracks expenses, and provides real-time recommendations through a responsive dashboard.
+              </p>
+              <div class="tag-row">
+                <span class="tag">React</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">Tailwind CSS</span>
+                <span class="tag">Google Gemini AI</span>
+              </div>
+              <div class="project-footer">
+                <button type="button" class="link-btn project-detail-trigger" data-project-id="tourist-assistant">
+                  Case Study
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+                <!-- Update href with the exact repository URL when pushed -->
+                <a href="https://github.com/sanjair1" target="_blank" rel="noopener noreferrer" class="link-muted" aria-label="View Sanjai R on GitHub for Personal Tourist Assistant">
+                  GitHub ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Eye-Controlled Virtual Mouse -->
+          <article class="project-card reveal" data-category="ai" data-project-id="virtual-mouse">
+            <div class="project-visual visual-vision" aria-hidden="true">
+              <svg viewBox="0 0 400 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="tg2" x1="0" y1="0" x2="400" y2="210" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#0ea5e9" stop-opacity="0.14"/>
+                    <stop offset="1" stop-color="#4f46e5" stop-opacity="0.08"/>
+                  </linearGradient>
+                </defs>
+                <rect width="400" height="210" fill="url(#tg2)"/>
+                <!-- Viewfinder corners -->
+                <g stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-opacity="0.65">
+                  <path d="M52 54V36H70"/>
+                  <path d="M330 36H348V54"/>
+                  <path d="M52 156V174H70"/>
+                  <path d="M330 174H348V156"/>
+                </g>
+                <!-- Stylized eye tracking geometry -->
+                <path d="M108 105 C144 58, 256 58, 292 105 C256 152, 144 152, 108 105Z" stroke="#2563eb" stroke-width="2" fill="var(--surface)" fill-opacity="0.65"/>
+                <circle cx="200" cy="105" r="32" stroke="#0284c7" stroke-width="1.8" stroke-dasharray="4 4"/>
+                <circle cx="200" cy="105" r="20" fill="#2563eb" fill-opacity="0.18" stroke="#2563eb" stroke-width="1.8"/>
+                <circle cx="200" cy="105" r="8" fill="#1e3a8a"/>
+                <circle cx="206" cy="99" r="3" fill="#ffffff"/>
+                <!-- Crosshair axes -->
+                <line x1="150" y1="105" x2="174" y2="105" stroke="#2563eb" stroke-opacity="0.5" stroke-width="1.2"/>
+                <line x1="226" y1="105" x2="250" y2="105" stroke="#2563eb" stroke-opacity="0.5" stroke-width="1.2"/>
+                <line x1="200" y1="55" x2="200" y2="79" stroke="#2563eb" stroke-opacity="0.5" stroke-width="1.2"/>
+                <line x1="200" y1="131" x2="200" y2="155" stroke="#2563eb" stroke-opacity="0.5" stroke-width="1.2"/>
+                <!-- Landmark dots -->
+                <circle cx="132" cy="96" r="2.8" fill="#0ea5e9"/>
+                <circle cx="158" cy="82" r="2.8" fill="#0ea5e9"/>
+                <circle cx="242" cy="82" r="2.8" fill="#0ea5e9"/>
+                <circle cx="268" cy="96" r="2.8" fill="#0ea5e9"/>
+                <circle cx="158" cy="128" r="2.8" fill="#0ea5e9"/>
+                <circle cx="242" cy="128" r="2.8" fill="#0ea5e9"/>
+                <!-- Smooth cursor vector -->
+                <path d="M222 122 L288 156" stroke="#4f46e5" stroke-width="1.5" stroke-dasharray="4 4"/>
+                <path d="M288 144 L288 168 L295 161 L303 161 Z" fill="#4f46e5"/>
+              </svg>
+              <span class="project-category-badge">Computer Vision</span>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Eye-Controlled Virtual Mouse</h3>
+              <p class="project-summary">
+                Real-time computer vision system enabling hands-free cursor control through webcam eye tracking, with tuned frame processing and cursor smoothing for precision.
+              </p>
+              <div class="tag-row">
+                <span class="tag">Python</span>
+                <span class="tag">OpenCV</span>
+                <span class="tag">NumPy</span>
+              </div>
+              <div class="project-footer">
+                <button type="button" class="link-btn project-detail-trigger" data-project-id="virtual-mouse">
+                  Case Study
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+                <!-- Update href with the exact repository URL when pushed -->
+                <a href="https://github.com/sanjair1" target="_blank" rel="noopener noreferrer" class="link-muted" aria-label="View Sanjai R on GitHub for Eye-Controlled Virtual Mouse">
+                  GitHub ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Sports Activities Management System -->
+          <article class="project-card reveal" data-category="fullstack" data-project-id="sports-management">
+            <div class="project-visual visual-sports" aria-hidden="true">
+              <svg viewBox="0 0 400 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="tg3" x1="0" y1="0" x2="400" y2="210" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#2563eb" stop-opacity="0.12"/>
+                    <stop offset="1" stop-color="#10b981" stop-opacity="0.08"/>
+                  </linearGradient>
+                </defs>
+                <rect width="400" height="210" fill="url(#tg3)"/>
+                <!-- Dashboard shell -->
+                <rect x="40" y="28" width="320" height="154" rx="12" fill="var(--surface)" stroke="var(--border)" stroke-width="1.2"/>
+                <!-- Header bar -->
+                <rect x="40" y="28" width="320" height="30" rx="12" fill="var(--surface-muted)"/>
+                <rect x="40" y="46" width="320" height="12" fill="var(--surface-muted)"/>
+                <circle cx="58" cy="43" r="4" fill="#94a3b8" fill-opacity="0.6"/>
+                <circle cx="72" cy="43" r="4" fill="#94a3b8" fill-opacity="0.4"/>
+                <rect x="92" y="39" width="84" height="8" rx="4" fill="var(--text-muted)" fill-opacity="0.22"/>
+                <!-- Notification bell badge -->
+                <rect x="302" y="36" width="44" height="14" rx="7" fill="#2563eb" fill-opacity="0.14"/>
+                <circle cx="312" cy="43" r="3" fill="#2563eb"/>
+                <rect x="320" y="41" width="18" height="4" rx="2" fill="#2563eb" fill-opacity="0.7"/>
+                <!-- Left mini cards (Players / Teams) -->
+                <rect x="56" y="72" width="104" height="44" rx="8" fill="var(--bg)" stroke="var(--border)" stroke-width="1"/>
+                <rect x="68" y="83" width="40" height="6" rx="3" fill="#2563eb" fill-opacity="0.8"/>
+                <rect x="68" y="96" width="76" height="5" rx="2.5" fill="var(--text-muted)" fill-opacity="0.25"/>
+                <rect x="56" y="124" width="104" height="44" rx="8" fill="var(--bg)" stroke="var(--border)" stroke-width="1"/>
+                <rect x="68" y="135" width="48" height="6" rx="3" fill="#10b981" fill-opacity="0.8"/>
+                <rect x="68" y="148" width="68" height="5" rx="2.5" fill="var(--text-muted)" fill-opacity="0.25"/>
+                <!-- Right schedule / bracket rows -->
+                <rect x="176" y="72" width="168" height="96" rx="8" fill="var(--bg)" stroke="var(--border)" stroke-width="1"/>
+                <line x1="176" y1="104" x2="344" y2="104" stroke="var(--border)" stroke-width="1"/>
+                <line x1="176" y1="136" x2="344" y2="136" stroke="var(--border)" stroke-width="1"/>
+                <circle cx="194" cy="88" r="5" fill="#2563eb"/>
+                <rect x="208" y="85" width="78" height="6" rx="3" fill="var(--text-muted)" fill-opacity="0.3"/>
+                <rect x="298" y="84" width="32" height="8" rx="4" fill="#2563eb" fill-opacity="0.18"/>
+                <circle cx="194" cy="120" r="5" fill="#10b981"/>
+                <rect x="208" y="117" width="68" height="6" rx="3" fill="var(--text-muted)" fill-opacity="0.3"/>
+                <rect x="298" y="116" width="32" height="8" rx="4" fill="#10b981" fill-opacity="0.18"/>
+                <circle cx="194" cy="152" r="5" fill="#0ea5e9"/>
+                <rect x="208" y="149" width="84" height="6" rx="3" fill="var(--text-muted)" fill-opacity="0.3"/>
+                <rect x="298" y="148" width="32" height="8" rx="4" fill="#0ea5e9" fill-opacity="0.18"/>
+              </svg>
+              <span class="project-category-badge">Full-Stack</span>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Sports Activities Management System</h3>
+              <p class="project-summary">
+                Full-stack platform to manage players, teams, schedules, and events with real-time notifications, backed by relational MySQL schemas and structured Flask routes.
+              </p>
+              <div class="tag-row">
+                <span class="tag">Python</span>
+                <span class="tag">Flask</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <div class="project-footer">
+                <button type="button" class="link-btn project-detail-trigger" data-project-id="sports-management">
+                  Case Study
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+                <!-- Update href with the exact repository URL when pushed -->
+                <a href="https://github.com/sanjair1" target="_blank" rel="noopener noreferrer" class="link-muted" aria-label="View Sanjai R on GitHub for Sports Activities Management System">
+                  GitHub ↗
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">04 / Skills</span>
+          <h2 class="section-title">Technical Toolkit</h2>
+          <p class="section-desc">
+            Core languages, frameworks, AI &amp; data tools, and engineering practices from academic projects and internships.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <h3 class="skill-category">Languages</h3>
+            <div class="skill-chips">
+              <span class="skill-chip">Python</span>
+              <span class="skill-chip">JavaScript</span>
+              <span class="skill-chip">SQL</span>
+              <span class="skill-chip">HTML5</span>
+              <span class="skill-chip">CSS3</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3 class="skill-category">Frameworks &amp; Libraries</h3>
+            <div class="skill-chips">
+              <span class="skill-chip">React</span>
+              <span class="skill-chip">Flask</span>
+              <span class="skill-chip">OpenCV</span>
+              <span class="skill-chip">NumPy</span>
+              <span class="skill-chip">Pandas</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3 class="skill-category">AI &amp; Data Tools</h3>
+            <div class="skill-chips">
+              <span class="skill-chip">Google Gemini AI</span>
+              <span class="skill-chip">Power BI</span>
+              <span class="skill-chip">Microsoft Excel</span>
+              <span class="skill-chip">Claude</span>
+              <span class="skill-chip">Codex</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3 class="skill-category">Databases &amp; Tools</h3>
+            <div class="skill-chips">
+              <span class="skill-chip">MySQL</span>
+              <span class="skill-chip">Git</span>
+              <span class="skill-chip">GitHub</span>
+              <span class="skill-chip">VS Code</span>
+            </div>
+          </article>
+
+          <article class="skill-card skill-card-wide reveal">
+            <h3 class="skill-category">Soft Skills</h3>
+            <div class="skill-chips">
+              <span class="skill-chip">Problem Solving</span>
+              <span class="skill-chip">Team Collaboration</span>
+              <span class="skill-chip">Adaptability</span>
+              <span class="skill-chip">Time Management</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education, Certifications & Workshops Section -->
+    <section class="section section-alt" id="credentials">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">05 / Credentials</span>
+          <h2 class="section-title">Education, Certifications &amp; Workshops</h2>
+          <p class="section-desc">
+            Academic foundation complemented by continuous learning in AI, machine learning, data tools, and UI/UX design.
+          </p>
+        </div>
+
+        <div class="edu-card reveal">
+          <div class="edu-left">
+            <span class="edu-badge">Undergraduate Degree</span>
+            <h3>Dhanalakshmi Srinivasan University</h3>
+            <p class="edu-degree">B.Tech (Bachelor of Technology) — Computer Science and Engineering</p>
+            <p class="edu-location">Samayapuram, Trichy, Tamil Nadu</p>
+          </div>
+          <div class="edu-right">
+            <div class="edu-meta-pill">2022 – 2026</div>
+            <div class="edu-cgpa">
+              <span class="cgpa-label">CGPA</span>
+              <span class="cgpa-value">7.3<small>/10</small></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="creds-grid">
+          <article class="cred-panel reveal">
+            <div class="cred-panel-head">
+              <h3>Certifications</h3>
+              <span class="cred-count">6</span>
+            </div>
+            <ul class="cred-list">
+              <li>
+                <span class="cred-title">Artificial Intelligence</span>
+                <span class="cred-issuer">Microsoft</span>
+              </li>
+              <li>
+                <span class="cred-title">Explore Internet Search and Beyond</span>
+                <span class="cred-issuer">Microsoft</span>
+              </li>
+              <li>
+                <span class="cred-title">Machine Learning</span>
+                <span class="cred-issuer">Simplilearn</span>
+              </li>
+              <li>
+                <span class="cred-title">Python Programming</span>
+                <span class="cred-issuer">Simplilearn</span>
+              </li>
+              <li>
+                <span class="cred-title">Deep Learning</span>
+                <span class="cred-issuer">Innova Tech</span>
+              </li>
+              <li>
+                <span class="cred-title">Advanced Microsoft Excel</span>
+                <span class="cred-issuer">Udemy</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="cred-panel reveal">
+            <div class="cred-panel-head">
+              <h3>Workshops</h3>
+              <span class="cred-count">3</span>
+            </div>
+            <ul class="cred-list">
+              <li>
+                <span class="cred-title">AI using Power BI</span>
+                <span class="cred-issuer">OfficeMaster</span>
+              </li>
+              <li>
+                <span class="cred-title">UI/UX Design</span>
+                <span class="cred-issuer">Livewire</span>
+              </li>
+              <li>
+                <span class="cred-title">Blockchain and AI/ML</span>
+                <span class="cred-issuer">Technical Workshop</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-shell reveal">
+          <div class="contact-info">
+            <span class="section-index">06 / Contact</span>
+            <h2 class="section-title">Let's build something together.</h2>
+            <p class="contact-desc">
+              I'm actively looking for entry-level Software Engineer opportunities where I can contribute to reliable, user-focused products and keep growing as an engineer.
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-row">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                    <path d="m22 7-10 6L2 7"></path>
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-label">Email</span>
+                  <div class="contact-val-row">
+                    <a href="mailto:sanjair285@gmail.com">sanjair285@gmail.com</a>
+                    <button type="button" class="copy-chip copy-email-btn" data-email="sanjair285@gmail.com" aria-label="Copy email address">Copy</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-label">Phone</span>
+                  <a href="tel:+918072684440">+91 80726 84440</a>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div>
+                  <span class="contact-label">Location</span>
+                  <span>Trichy, Tamil Nadu, India</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-socials">
+              <a href="https://github.com/sanjair1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                GitHub ↗
+              </a>
+              <a href="https://www.linkedin.com/in/-sanjai-r" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                LinkedIn ↗
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form" aria-label="Send a message via email">
+            <h3 class="form-title">Send a quick message</h3>
+            <p class="form-hint">Opens your email client with a pre-filled draft to sanjair285@gmail.com.</p>
+
+            <div class="field">
+              <label for="sender-name">Your Name</label>
+              <input id="sender-name" name="name" type="text" placeholder="Alex Kumar" required />
+            </div>
+
+            <div class="field">
+              <label for="sender-email">Your Email</label>
+              <input id="sender-email" name="email" type="email" placeholder="alex@company.com" required />
+            </div>
+
+            <div class="field">
+              <label for="sender-message">Message</label>
+              <textarea id="sender-message" name="message" rows="4" placeholder="Hi Sanjai, I'd like to discuss a software engineering opportunity..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Compose Email
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="current-year">2026</span> Sanjai R. Built with clean HTML, CSS &amp; JavaScript.</p>
+      <div class="footer-links">
+        <a href="https://github.com/sanjair1" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/-sanjai-r" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:sanjair285@gmail.com">Email</a>
+        <a href="#top" class="back-to-top" aria-label="Back to top">↑ Top</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Accessible Project Detail Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="modal-category" id="modal-category">Category</span>
+          <h3 id="modal-title">Project Title</h3>
+        </div>
+        <button type="button" class="icon-btn modal-close" id="modal-close" aria-label="Close project details">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-overview" id="modal-overview"></p>
+        <div class="modal-section">
+          <h4>Key Contributions &amp; Features</h4>
+          <ul class="modal-list" id="modal-highlights"></ul>
+        </div>
+        <div class="modal-section">
+          <h4>Technologies Used</h4>
+          <div class="tag-row" id="modal-tags"></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary btn-sm" id="modal-close-secondary">Close</button>
+        <a href="https://github.com/sanjair1" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" id="modal-github-link">
+          View on GitHub ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
